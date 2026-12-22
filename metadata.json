@@ -1,0 +1,6 @@
+{
+  "name": "OWASP Web Testing Lab",
+  "description": "Authorized local training workbench for testing authentication, access control, input handling, and security headers with sanitized findings reporting.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
